@@ -43,6 +43,7 @@ To create the solid model from given drawing and section the solid model
 ## OUTPUT:
 [EX4.1 Drawing.pdf](https://github.com/user-attachments/files/35791206/EX4.1.Drawing.pdf)
 <img width="888" height="631" alt="image" src="https://github.com/user-attachments/assets/37aaf20c-e6b8-49f1-b19d-30e617a0ef76" />
+<img width="800" height="670" alt="image" src="https://github.com/user-attachments/assets/852bf52e-6db1-44d4-a102-0dd9303b64f6" />
 
 ## RESULT:
 
